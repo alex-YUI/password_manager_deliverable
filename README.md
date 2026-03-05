@@ -39,8 +39,7 @@ Alexandra Paola Rodríguez Medina
 
 3. **Verifica la seguridad de la contraseña.**
 
-   > ![](./img/image1.png){width="5.291666666666667in"
-   > height="2.7381944444444444in"}
+   > ![](./img/image1.png)
 
 ---
 
@@ -50,18 +49,15 @@ Alexandra Paola Rodríguez Medina
 
 1. **Instalación de Bitwarden.**
 
-   > ![](./img/image2.png){width="6.260416666666667in"
-   > height="1.53125in"}
+   > ![](./img/image2.png)
 
 2. **Creación de cuenta.**
 
-   > ![](./img/image3.png){width="6.260416666666667in"
-   > height="3.1979166666666665in"}
+   > ![](./img/image3.png)
 
 3. **Exploración de Funciones.**
 
-   > ![](./img/image4.png){width="6.341666666666667in"
-   > height="3.2604166666666665in"}
+   > ![](./img/image4.png)
 
 ---
 
@@ -71,20 +67,16 @@ Alexandra Paola Rodríguez Medina
 
 1. **Instala y configura el gestor de contraseñas.**
 
-   > ![](./img/image2.png){width="6.072916666666667in"
-   > height="1.53125in"}
+   > ![](./img/image2.png)
 
 2. **Configura la autenticación de dos factores (2FA).**
 
-   > ![](./img/image5.png){width="6.041666666666667in"
-   > height="3.0208333333333335in"}
+   > ![](./img/image5.png)
 
 3. **Genera y guarda una nueva contraseña.**
 
-   > ![](./img/image6.png){width="6.0625in"
-   > height="0.9895833333333334in"}
+   > ![](./img/image6.png)
 
 4. **Prueba la función de autocompletar.**
 
-   > ![](./img/image7.png){width="6.045138888888889in"
-   > height="2.373611111111111in"}
+   > ![](./img/image7.png)
